@@ -1,0 +1,6 @@
+{
+  "name": "VistaLoureiro Studio — Personalizador de Camisa Polo",
+  "description": "Personalizador 2D de Camisas Polo com geração automática de Ficha Técnica de Produção em formato A3 horizontal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
